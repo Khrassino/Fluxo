@@ -2,6 +2,24 @@
 
 Notable changes to Fluxo are documented in this file.
 
+## [1.1.0] - 2026-12-27
+
+### Added
+- Workspace selection and grouping capabilities.
+- Undo and redo support in the Workspace.
+- Context-aware welcome onboarding cards to help users explore Fluxo.
+
+### Improved
+- Timer interface and visual presentation.
+- Workspace editing, interaction, and layout consistency.
+- Panel alignment and overall interface consistency.
+- Inline mathematical formula alignment, including fractions, exponents, and subscripts.
+- Portuguese and English localization across the interface.
+
+### Notes
+- This release includes the changes merged into the `main` branch since version 1.0.1.
+- The Windows desktop installer is distributed separately as a release asset.
+
 ## [1.0.1] - 2026-11-19
 
 ### Added
